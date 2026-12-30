@@ -1,0 +1,23 @@
+{
+  "loyalty": {
+    "6381560956": {
+      "phone": "6381560956",
+      "name": "Valued Guest",
+      "stamps": 0,
+      "totalVisits": 0,
+      "rewardsAvailable": 0,
+      "rewardsRedeemed": 0,
+      "tier": {
+        "id": "welcome",
+        "name": "Welcome Member",
+        "minStamps": 0,
+        "discountPercent": 0,
+        "perkSummary": "Collect 1 stamp per visit · Unlock 10% off at Stamp 3"
+      },
+      "nextMilestoneStamps": 3,
+      "history": [],
+      "updatedAt": "2026-11-15T15:17:44.411Z"
+    }
+  },
+  "bookings": []
+}
